@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-body bg-surface-light text-slate-700 dark:bg-surface-dark dark:text-slate-200 transition-colors duration-300;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display text-slate-900 dark:text-white;
+  }
+  ::selection {
+    @apply bg-primary-200 text-primary-900;
+  }
+  /* Visible keyboard focus ring across the app */
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+    @apply outline-none ring-2 ring-primary-400 ring-offset-2 ring-offset-white dark:ring-offset-slate-900;
+  }
+}
+
+@layer components {
+  /* Signature glassmorphism surface used across cards, navbars and modals */
+  .glass-panel {
+    @apply bg-white/70 dark:bg-slate-900/60 backdrop-blur-xl border border-white/60 dark:border-white/10 shadow-glass dark:shadow-glass-dark;
+  }
+  .section-container {
+    @apply max-w-7xl mx-auto px-6 sm:px-8 lg:px-10;
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-xs font-semibold tracking-[0.2em] uppercase text-primary-600 dark:text-primary-300;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-primary-600 to-primary-500 px-6 py-3 font-semibold text-white shadow-glow transition-all duration-300 hover:brightness-110 hover:-translate-y-0.5 active:translate-y-0 disabled:opacity-50 disabled:pointer-events-none;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-primary-200 dark:border-white/15 bg-white/70 dark:bg-white/5 px-6 py-3 font-semibold text-primary-700 dark:text-white backdrop-blur-md transition-all duration-300 hover:bg-white hover:-translate-y-0.5;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 font-medium text-slate-600 dark:text-slate-300 transition-colors hover:bg-primary-50 dark:hover:bg-white/5;
+  }
+  .input-field {
+    @apply w-full rounded-xl border border-slate-200 dark:border-white/10 bg-white/80 dark:bg-white/5 px-4 py-2.5 text-sm text-slate-700 dark:text-slate-100 placeholder:text-slate-400 focus:border-primary-400 transition-colors;
+  }
+  .card-surface {
+    @apply glass-panel rounded-2xl p-6;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary-600 via-primary-500 to-accent-500 bg-clip-text text-transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar { width: 6px; height: 6px; }
+  .scrollbar-thin::-webkit-scrollbar-thumb { @apply bg-primary-200 dark:bg-white/10 rounded-full; }
+}
