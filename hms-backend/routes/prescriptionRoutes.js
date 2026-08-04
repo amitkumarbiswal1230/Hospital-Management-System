@@ -1,0 +1,16 @@
+const express = require('express')
+const router = express.Router()
+const {
+  getPrescriptions, getPrescription, createPrescription, updatePrescription, deletePrescription,
+} = require('../controllers/prescriptionController')
+const { protect, authorize } = require('../middleware/auth')
+const validateRequest = require('../middleware/validateRequest')
+const { createPrescriptionValidator } = require('../validators/prescriptionValidators')
+
+router.get('/', protect, getPrescriptions)
+router.get('/:id', protect, getPrescription)
+router.post('/', protect, authorize('doctor', 'admin'), createPrescriptionValidator, validateRequest, createPrescription)
+router.put('/:id', protect, authorize('doctor', 'admin'), updatePrescription)
+router.delete('/:id', protect, authorize('doctor', 'admin'), deletePrescription)
+
+module.exports = router
