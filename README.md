@@ -362,14 +362,6 @@ During this internship project, we implemented:
 
 ---
 
-⭐ Project Status
-
-🟢 Development Completed
-🟢 Internship Submission Ready
-🟢 GitHub Portfolio Ready
-
----
-
 <p align="center">🏥 MediCare+
 
 "Technology For Better Healthcare Management"
