@@ -264,7 +264,7 @@ npm run seed
 
 👨‍💻 Internship Project Team
 
-Name| Registration Number
+Name| Registration Number:-
 AMIT KUMAR BISWAL| 2501445327
 Swayam Prakash Rout| 2501445304
 Soumya Ranjan Mishra| 2501445407
