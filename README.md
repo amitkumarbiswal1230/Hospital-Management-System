@@ -1,70 +1,324 @@
-# MediCore — Hospital Management System (Frontend)
+🏥 Hospital Management System (HMS)
 
-A premium, production-styled Hospital Management System frontend built for a
-college final-year project submission.
+<div align="center">🩺 Smart Hospital Management System
 
-## Tech Stack
-- React 18 + Vite
-- Tailwind CSS (custom design tokens — see `tailwind.config.js`)
-- React Router DOM v6
-- Framer Motion (page/section animations)
-- React Icons (Feather set)
-- Recharts (dashboard analytics)
-- Axios (API-ready service layer)
+A Premium Full-Stack Healthcare Management Platform
 
-## Getting Started
-```bash
+Modern • Secure • Responsive • Scalable • Industry-Level
+
+<p>"Node.js" (https://img.shields.io/badge/Node.js-20+-339933?style=for-the-badge&logo=node.js&logoColor=white)
+"Express.js" (https://img.shields.io/badge/Express.js-Backend-black?style=for-the-badge&logo=express)
+"React" (https://img.shields.io/badge/React.js-Frontend-61DAFB?style=for-the-badge&logo=react)
+"Vite" (https://img.shields.io/badge/Vite-Build-646CFF?style=for-the-badge&logo=vite)
+"MongoDB" (https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb)
+"JWT" (https://img.shields.io/badge/JWT-Secure-orange?style=for-the-badge)
+"Tailwind CSS" (https://img.shields.io/badge/TailwindCSS-Modern_UI-06B6D4?style=for-the-badge&logo=tailwindcss)
+
+</p>🎓 Final Year College Project
+
+A Complete Digital Healthcare Management Solution with Modern UI/UX and Secure Backend Architecture.
+
+</div>---
+
+📖 About The Project
+
+The Hospital Management System (HMS) is a complete healthcare management platform developed using the MERN Stack. It digitizes hospital operations by providing separate dashboards for Admin, Doctor, and Patient, ensuring efficient appointment management, secure medical records, prescription handling, analytics, and role-based access control.
+
+The project follows industry-standard coding practices and modern software architecture, making it suitable for academic demonstrations and real-world learning.
+
+---
+
+✨ Key Features
+
+👨‍💼 Admin Portal
+
+- Dashboard Analytics
+- Manage Doctors
+- Manage Patients
+- Manage Departments
+- Revenue Reports
+- Appointment Management
+- Hospital Statistics
+- Search & Filters
+- Doctor Performance
+- Activity Monitoring
+
+---
+
+👨‍⚕️ Doctor Portal
+
+- Doctor Dashboard
+- Patient Overview
+- Appointment Management
+- Medical Records
+- Prescription Management
+- Schedule Management
+- Daily Analytics
+
+---
+
+🧑 Patient Portal
+
+- Secure Registration/Login
+- Book Appointments
+- Search Doctors
+- View Medical Records
+- Download Prescriptions
+- Health Summary
+- Notifications
+
+---
+
+🚀 Premium Features
+
+- 🔐 JWT Authentication
+- 🛡 Role-Based Authorization
+- 📊 Interactive Analytics Dashboard
+- 📅 Smart Appointment Scheduling
+- 💊 Prescription Management
+- 📁 Medical Records Management
+- 🔔 Real-Time Notifications
+- 🌙 Dark Mode Ready
+- 📱 Fully Responsive Design
+- ⚡ RESTful APIs
+- 📈 Search, Filter & Pagination
+- 🏥 Department Management
+
+---
+
+🛠 Technology Stack
+
+Frontend
+
+- React.js
+- Vite
+- Tailwind CSS
+- React Router DOM
+- Framer Motion
+- Axios
+- React Icons
+- Recharts / Chart.js
+
+Backend
+
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT
+- bcryptjs
+- Helmet
+- Morgan
+- Multer
+- Express Validator
+
+---
+
+📂 Project Structure
+
+Hospital-Management-System/
+│
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   └── package.json
+│
+├── backend/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── validators/
+│   ├── services/
+│   ├── utils/
+│   ├── seed/
+│   ├── uploads/
+│   ├── server.js
+│   └── package.json
+│
+└── README.md
+
+---
+
+👥 User Roles
+
+Role| Access
+👨‍💼 Admin| Full System Control
+👨‍⚕️ Doctor| Patients, Records & Prescriptions
+🧑 Patient| Book Appointments & View Records
+
+---
+
+📊 Dashboard Analytics
+
+✔ Total Doctors
+
+✔ Total Patients
+
+✔ Total Appointments
+
+✔ Monthly Revenue
+
+✔ Monthly Appointments
+
+✔ Appointment Status
+
+✔ Department Statistics
+
+✔ Doctor Performance
+
+✔ Recent Activities
+
+---
+
+🏥 Departments
+
+- Cardiology
+- Neurology
+- Orthopedics
+- Pediatrics
+- Dermatology
+- General Medicine
+- Gynecology
+- Emergency
+- Radiology
+
+---
+
+🔐 Security
+
+- JWT Authentication
+- Password Encryption
+- Helmet Security
+- CORS Protection
+- Input Validation
+- Role-Based Authorization
+- MongoDB Injection Protection
+- Centralized Error Handling
+
+---
+
+🌱 Demo Accounts
+
+Role| Email| Password
+Admin| admin@hospital.com| Admin@123
+Doctor| doctor@hospital.com| Doctor@123
+Patient| patient@hospital.com| Patient@123
+
+---
+
+⚙ Environment Variables
+
+PORT=5000
+
+MONGODB_URI=your_mongodb_connection_string
+
+JWT_SECRET=your_secret_key
+
+CLIENT_URL=http://localhost:5173
+
+---
+
+🚀 Installation
+
+Clone Repository
+
+git clone https://github.com/your-username/Hospital-Management-System.git
+
+Backend
+
+cd backend
 npm install
-npm run dev       # http://localhost:5173
-npm run build     # production build to /dist
-```
+npm run dev
 
-## Demo Accounts
-Login uses a mock auth flow (`src/context/AuthContext.jsx`) — no real backend
-required to explore the app. On the Sign In screen, pick a role tab
-(Admin / Doctor / Patient), enter any email + password, and you'll land in
-that role's dashboard:
+Frontend
 
-| Role    | Route      |
-|---------|------------|
-| Admin   | `/admin`   |
-| Doctor  | `/doctor`  |
-| Patient | `/patient` |
+cd frontend
+npm install
+npm run dev
 
-## Project Structure
-```
-src/
- ├── components/
- │    ├── ui/          Button, Card, Modal, Table, Badge, Loader, SearchBar…
- │    ├── layout/       Navbar, Footer, Sidebar, DashboardNavbar
- │    ├── landing/       Hero, Services, Departments, Testimonials…
- │    └── charts/       Recharts wrappers (Revenue, Department, Patient trend)
- ├── pages/
- │    ├── landing/      Home.jsx
- │    ├── auth/         Login.jsx, Register.jsx
- │    ├── admin/        AdminDashboard + Doctors/Patients/Appointments/Reports/Settings
- │    ├── doctor/       DoctorDashboard + Patients/Schedule/Prescriptions/Records
- │    └── patient/      PatientDashboard + Appointments/History/Prescriptions/Health
- ├── layouts/           MainLayout (public site), DashboardLayout (sidebar+topbar shell)
- ├── context/           ThemeContext (dark mode), AuthContext (demo auth), ToastContext
- ├── hooks/             useLocalStorage, useDebounce
- ├── data/              mockData.js — swap for real API responses
- ├── services/          api.js — pre-wired Axios instance + endpoint groups
- └── utils/             helpers.js — formatters, class merging, status colors
-```
+---
 
-## Connecting a Real Backend
-Every page currently reads from `src/data/mockData.js`. To connect a real
-API: point `VITE_API_BASE_URL` at your server (see `.env.example`), then
-replace the mock imports in each page with calls from `src/services/api.js`
-(`authApi`, `patientApi`, `doctorApi`, `appointmentApi`).
+🌱 Seed Database
 
-## Design Notes
-- Color system: clinical blue primary + soft teal "vital sign" accent, with
-  a coral `vital` color reserved for emergency/alert moments only.
-- Glassmorphism (`.glass-panel`) is used consistently for navbars, sidebars,
-  modals and cards so the whole app reads as one coherent surface language.
-- The recurring ECG pulse-line motif (hero, loaders) ties the visual identity
-  back to the healthcare subject matter instead of using a generic spinner.
-- Dark mode is fully supported via Tailwind's `class` strategy — toggle from
-  the navbar (public site) or dashboard topbar.
+npm run seed
+
+---
+
+📦 Available Commands
+
+npm run dev
+
+npm start
+
+npm run seed
+
+---
+
+👨‍💻 Project Team
+
+Member| Registration Number
+AMIT KUMAR BISWAL| 2501445327
+SWAYAM PRAKASH ROUT| 2501445304
+SOUMYA RANJAN MISHRA| 2501445407
+DIBYA DARSHAN DHAL| 2501445347
+
+---
+
+🎯 Project Highlights
+
+- ✅ Premium Healthcare Dashboard
+- ✅ Modern SaaS Inspired UI
+- ✅ Industry-Level Backend Architecture
+- ✅ Secure Authentication
+- ✅ Responsive Design
+- ✅ RESTful APIs
+- ✅ MongoDB Database
+- ✅ Production Ready Structure
+- ✅ College Final Year Project
+- ✅ Easy Axios Integration
+
+---
+
+📚 Future Scope
+
+- AI Health Assistant
+- Online Payment Gateway
+- Video Consultation
+- Email & SMS Notifications
+- Laboratory Management
+- Pharmacy Management
+- Inventory Management
+- Multi-Hospital Support
+- Cloud Deployment
+
+---
+
+🤝 Contributing
+
+Contributions, suggestions, and improvements are welcome.
+
+1. Fork the repository
+2. Create a new feature branch
+3. Commit your changes
+4. Push the branch
+5. Create a Pull Request
+
+---
+
+📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+<div align="center">💙 Thank You for Visiting
+
+⭐ If you like this project, don't forget to Star the Repository!
+
+Developed with ❤️ by Team HMS
+
+Academic Session 2025–2026
+
+</div>
