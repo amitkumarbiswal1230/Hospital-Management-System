@@ -8,7 +8,7 @@
 </p><h3 align="center">
 A Modern Full-Stack Healthcare Management Platform Designed for Hospitals, Doctors & Patients
 </h3><p align="center">
-  <b>Final Year College Project | Full Stack Web Application | Industry Inspired Healthcare Software</b>
+  <b> Full Stack Web Application | Industry Inspired Healthcare Software</b>
 </p>---
 
 🌟 About The Project
